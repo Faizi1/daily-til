@@ -843,3 +843,11 @@ Each entry is a problem to solve — check it off and add real notes when you so
 - Notes:
 
 ---
+
+## 2026-12-22 — Arrays
+**Problem:** [Maximum Subarray (Kadane's)](https://leetcode.com/problems/maximum-subarray/)
+
+- [ ] Solved
+- Notes:
+
+---
